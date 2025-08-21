@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NFC Payment Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h2>Payment Form</h2>
+    <input type="text" id="cardNumber" placeholder="Card Number">
+    <input type="text" id="expiry" placeholder="MM/YY">
+
+    <button class="nfc-btn" onclick="startNfcFlow()">Fill with NFC</button>
+    <button>Pay Now</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
